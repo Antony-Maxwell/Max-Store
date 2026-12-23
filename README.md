@@ -30,11 +30,9 @@ Built as part of the Flutter Developer Machine Test for **Abel Techsoft Pvt. Ltd
 
 ## Screenshots
 
-Add your screenshots to the `screenshots/` directory.
-
 | Product Listing | Product Details |
 |---|---|
-| ![Product Listing](screenshots/product_listing.png) | ![Product Details](screenshots/product_details.png) |
+| ![Product Listing](screenshots/product_listing.jpeg) | ![Product Details](screenshots/product_details.jpeg) |
 
 ## Tech Stack
 
